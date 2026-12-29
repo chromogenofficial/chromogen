@@ -21,8 +21,8 @@ Instead of dropping a preset on a finished JPEG, Chromogen develops the photo th
 | Platform | Download | Requirements |
 |---|---|---|
 | Windows 10 / 11 (64-bit) | [ChromogenSetup.exe](https://github.com/chromogenofficial/chromogen/releases/latest/download/ChromogenSetup.exe) | 8 GB RAM (16 GB for RAW and batch work), about 2 GB of disk |
-| macOS 11 or later, Apple Silicon (M1 to M4) | [Chromogen-AppleSilicon.dmg](https://github.com/chromogenofficial/chromogen/releases/download/mac-latest/Chromogen-AppleSilicon.dmg) | 8 GB RAM (16 GB for RAW and batch work), about 2 GB of disk |
-| macOS 11 or later, Intel | [Chromogen.dmg](https://github.com/chromogenofficial/chromogen/releases/download/mac-latest/Chromogen.dmg) | 8 GB RAM (16 GB for RAW and batch work), about 2 GB of disk |
+| macOS 13.4 or later, Apple Silicon (M1 and later) | [Chromogen-AppleSilicon.dmg](https://github.com/chromogenofficial/chromogen/releases/download/mac-latest/Chromogen-AppleSilicon.dmg) | 8 GB RAM (16 GB for RAW and batch work), about 2 GB of disk |
+| macOS 13.4 or later, Intel | [Chromogen.dmg](https://github.com/chromogenofficial/chromogen/releases/download/mac-latest/Chromogen.dmg) | 8 GB RAM (16 GB for RAW and batch work), about 2 GB of disk |
 
 The macOS builds are notarized by Apple. Install notes: https://chromogen.app/download. Current version numbers and release notes: https://chromogen.app/changelog
 
@@ -62,7 +62,7 @@ Every stock is measured from a reference target shot on real film and read on la
 
 ## Trial and pricing
 
-Free 4-day trial with the real app: full RAW developing, all 13 stocks and 36 looks, exports up to 2048 px, no credit card. On Windows the exports are clean; on macOS premium stocks and looks carry a trial mark. Then $29 a month, $228 a year, or $498 once (lifetime, every future update included). One license activates both the Windows and the macOS app, on one computer at a time.
+Free 4-day trial with the real app: full RAW developing, all 13 stocks and 36 looks, exports up to 2048 px, no credit card. The exports are clean. Then $29 a month, $228 a year, or $498 once (lifetime, every future update included). One license activates both the Windows and the macOS app, on one computer at a time.
 
 ## Support
 
